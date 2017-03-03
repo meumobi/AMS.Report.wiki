@@ -1,7 +1,11 @@
 Data table: http://plnkr.co/edit/PxBaZs?p=preview
 
+[Building Mobile Apps with Ionic 2 - Video Course ](https://www.youtube.com/channel/UCbVZdLngJH6KOJvpAOO3qTw)
+[Introduction to Ionic 2](https://code.tutsplus.com/articles/introduction-to-ionic-2--cms-28193)
+
 - Responsive Grid:
   - [Build Awesome Desktop Apps with Ionic’s NEW Responsive Grid](http://blog.ionic.io/build-awesome-desktop-apps-with-ionics-new-responsive-grid/)
   - [Ionic2 grid component for responsive layout](http://blog.ionic.io/layout-the-cool-way-using-the-ionic-2-grid-component/)
   - http://ui-grid.info/
 - [Split Pane](http://blog.ionic.io/testing-split-pane-support/)
+- [Create a Menu with Active Page Highlight in Ionic 2](https://www.youtube.com/watch?v=zHlI_j7Veyg)
