@@ -9,3 +9,12 @@ Data table: http://plnkr.co/edit/PxBaZs?p=preview
   - http://ui-grid.info/
 - [Split Pane](http://blog.ionic.io/testing-split-pane-support/)
 - [Create a Menu with Active Page Highlight in Ionic 2](https://www.youtube.com/watch?v=zHlI_j7Veyg)
+
+
+# Building a CRUD Ionic 2 Application with Firebase & AngularFire
+http://www.joshmorony.com/building-a-crud-ionic-2-application-with-firebase-angularfire/
+
+- [Ionic Firebase Authentication](https://javebratt.com/ionic-firebase-authentication/)
+- [AngularFire2 Authentication with Ionic2](https://github.com/angular/angularfire2/blob/master/docs/Auth-with-Ionic2.md)
+- [How to Use Ionic 2 Firebase Integration For Cloud Sync and User Signup](https://devdactic.com/ionic-2-firebase/)
+- [Data service using Ionic 2 and Firebase](https://www.pluralsight.com/guides/front-end-javascript/ionic-2-and-firebase)
