@@ -9,7 +9,9 @@ Data table: http://plnkr.co/edit/PxBaZs?p=preview
   - http://ui-grid.info/
 - [Split Pane](http://blog.ionic.io/testing-split-pane-support/)
 - [Create a Menu with Active Page Highlight in Ionic 2](https://www.youtube.com/watch?v=zHlI_j7Veyg)
-
+- [Page navigation: NavController](https://kelvindart.com/controlling-page-navigation)
+- [Ionic’s IONIC_ENV environment variable](http://www.roblouie.com/article/296/ionic-2-environment-variables-the-best-way)
+- [Send Data with POST Requests](https://www.youtube.com/watch?v=J3J60bnR4rk)
 
 # Building a CRUD Ionic 2 Application with Firebase & AngularFire
 http://www.joshmorony.com/building-a-crud-ionic-2-application-with-firebase-angularfire/
